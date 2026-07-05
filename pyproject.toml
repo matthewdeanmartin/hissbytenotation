@@ -50,7 +50,7 @@ all = ["black", "glom", "cerberus"]
 [dependency-groups]
 dev = [
     "jiggle-version>=2.1.0",
-    "keepachangelog-manager-fork[all]>=6.5.0",
+    "keepachangelog-manager-fork[all]>=6.6.0",
     "troml-dev-status>=0.6.0",
     "dont-be-lazy>=0.1.2",
     "pydoc-fork>=3.0.0",
