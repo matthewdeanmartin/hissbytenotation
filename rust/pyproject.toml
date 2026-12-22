@@ -11,7 +11,7 @@ authors = [
 ]
 license = {text = "MIT"}
 readme = "../README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 keywords = ["serializer", "deserializer", "hbn",]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -19,7 +19,6 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -30,6 +29,8 @@ dependencies = [
 ]
 
 [project.urls]
+Homepage = "https://matthewdeanmartin.github.io/hissbytenotation/"
+Repository = "https://github.com/matthewdeanmartin/hissbytenotation"
 "Bug Tracker" = "https://github.com/matthewdeanmartin/hissbytenotation/issues"
 "Change Log" = "https://github.com/matthewdeanmartin/hissbytenotation/blob/main/CHANGES.md"
 

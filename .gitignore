@@ -18,6 +18,9 @@ lib/
 lib64/
 parts/
 sdist/
+landing/public/
+landing/resources/
+landing/.hugo_build.lock
 var/
 wheels/
 share/python-wheels/

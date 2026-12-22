@@ -11,17 +11,20 @@ It is a small wrapper all the ways that python has to convert python literals to
 - import
 - etc.
 
-However, I don't recommend using any of those except Pickle because performance is so bad. Instead use hsbn with the
-rust speed ups which are now the default.
+The default deserializer uses `ast.literal_eval`. The optional Rust parser is available with `by_rust=True` when the
+extension is installed. Modes based on `eval`, `exec`, import, and Pickle should only be used with trusted data.
 
 ## Safety
 
-`ast.literal_eval` is safer than `eval` but the python docs still imply that there are malicious payloads. I'm not
-sure if they are the same problems that could affect json or other formats.
+`ast.literal_eval` parses literals without executing arbitrary Python code, but specially crafted or very large input
+can still exhaust memory or CPU. Treat untrusted input with size and resource limits.
 
-The Rust parser (`by_rust=True`) is safe — it only parses literal syntax and never executes arbitrary code.
+The Rust parser (`by_rust=True`) parses literal syntax without evaluating code. The `eval`, `exec`, and import modes
+execute Python code and must be reserved for trusted input.
 
 ## Installation
+
+Python 3.11 or newer is required.
 
 Install the base package with:
 
@@ -255,8 +258,8 @@ structures than ast.literal_eval can handle.
 
 Because ast.literal_eval is so slow, there are other options for deserialization:
 
-- **Rust parser** (`by_rust=True`): ~14x faster than ast.literal_eval. Safe — no code execution. Available when the optional Rust extension is present.
-- **default**: ast.literal_eval with validation enabled. Very slow, very safe.
+- **Rust parser** (`by_rust=True`): ~14x faster than ast.literal_eval in the benchmark below. No code execution. Available when the optional Rust extension is present.
+- **default**: ast.literal_eval with validation enabled. Does not execute code, but input can still exhaust resources.
 - **eval** (`by_eval=True`): Slow, only for trusted data.
 - **exec** (`by_exec=True`): Slow, only for trusted data.
 - **import** (`by_import=True`): Two times faster than exec, only for trusted data.
@@ -274,7 +277,7 @@ Because ast.literal_eval is so slow, there are other options for deserialization
 | HBN (import)           | 10.790s | unsafe    |
 | repr() only            |  0.339s | serialize |
 
-**Rust parser is ~14x faster than ast.literal_eval** and the fastest safe option.
+**Rust parser was ~14x faster than ast.literal_eval in this benchmark.** Performance varies by workload and platform.
 
 Run the benchmark yourself:
 
@@ -296,6 +299,7 @@ nothing like the source code, nor json.
 
 ## Project Links
 
+- [Homepage](https://matthewdeanmartin.github.io/hissbytenotation/)
 - [GitHub](https://github.com/matthewdeanmartin/hissbytenotation)
 - [PyPI](https://pypi.org/project/hissbytenotation/)
 - [Bug Tracker](https://github.com/matthewdeanmartin/hissbytenotation/issues)

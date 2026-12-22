@@ -11,7 +11,7 @@ authors = [
 ]
 license = {text = "MIT"}
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 keywords = ["serializer", "deserializer", "hbn",]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -19,9 +19,9 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
@@ -29,6 +29,8 @@ dependencies = [
 ]
 
 [project.urls]
+Homepage = "https://matthewdeanmartin.github.io/hissbytenotation/"
+Repository = "https://github.com/matthewdeanmartin/hissbytenotation"
 "Bug Tracker" = "https://github.com/matthewdeanmartin/hissbytenotation/issues"
 "Change Log" = "https://github.com/matthewdeanmartin/hissbytenotation/blob/main/CHANGELOG.md"
 
@@ -49,6 +51,8 @@ all = ["black", "glom", "cerberus"]
 
 [dependency-groups]
 dev = [
+    # Keep development tooling on a patched filelock.
+    "filelock>=4.2.1",
     "jiggle-version>=2.1.0",
     "keepachangelog-manager-fork[all]>=6.6.0",
     "troml-dev-status>=0.6.0",
@@ -74,7 +78,7 @@ dev = [
 
 [tool.black]
 line-length = 120
-target-version = ['py310']
+target-version = ['py311']
 include = '\.pyi?$'
 exclude = '''
 
@@ -187,7 +191,7 @@ per-file-ignores = { }
 # Allow unused variables when underscore-prefixed.
 dummy-variable-rgx = "^(_+|(_+[a-zA-Z0-9_]*[a-zA-Z0-9]+?))$"
 
-# Assume Python 3.10.
+# Assume Python 3.11.
 target-version = "py311"
 
 [tool.scriv]

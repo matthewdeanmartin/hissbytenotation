@@ -1,0 +1,12 @@
+baseURL = 'https://matthewdeanmartin.github.io/hissbytenotation/'
+locale = 'en-US'
+title = 'Hiss Byte Notation — Python literals as a data format'
+enableRobotsTXT = true
+disableKinds = ['taxonomy', 'term', 'RSS']
+
+[params]
+description = 'Serialize Python values as readable Python literal notation with Hiss Byte Notation. Use the library, hbn CLI, or GUI; choose the parser that fits your trust boundary.'
+
+[sitemap]
+changefreq = 'monthly'
+priority = 1.0

@@ -1,5 +1,7 @@
 # Installation
 
+Python 3.11 or newer is required.
+
 Install the base package with:
 
 ```bash
