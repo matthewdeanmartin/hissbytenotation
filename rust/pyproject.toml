@@ -10,7 +10,7 @@ authors = [
     {name = "Matthew Martin", email = "matthewdeanmartin@gmail.com"},
 ]
 license = {text = "MIT"}
-readme = "../README.md"
+readme = "README.md"
 requires-python = ">=3.11"
 keywords = ["serializer", "deserializer", "hbn",]
 classifiers = [
