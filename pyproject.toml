@@ -30,6 +30,7 @@ dependencies = [
 ]
 
 [project.urls]
+Documentation = "https://github.com/matthewdeanmartin/hissbytenotation#readme"
 Homepage = "https://matthewdeanmartin.github.io/hissbytenotation/"
 Repository = "https://github.com/matthewdeanmartin/hissbytenotation"
 "Bug Tracker" = "https://github.com/matthewdeanmartin/hissbytenotation/issues"
