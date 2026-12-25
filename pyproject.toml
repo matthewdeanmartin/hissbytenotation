@@ -141,6 +141,7 @@ schema_version = "current"
 [[tool.changelogmanager.components]]
 name = "default"
 changelog = "CHANGELOG.md"
+version_files = ["pyproject.toml", "rust/pyproject.toml"]
 
 
 [tool.isort]
