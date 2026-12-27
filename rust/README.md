@@ -44,11 +44,11 @@ If you use `uv`, the equivalent command is:
 uv sync --extra all
 ```
 
-Install just one optional feature with one of these extras:
+Extras are never installed unless you name them. To add just one feature:
 
 - `fmt` for `hbn fmt` / Black integration: `pip install "hissbytenotation[fmt]"` or `uv sync --extra fmt`
 - `glom` for query and mutation commands: `pip install "hissbytenotation[glom]"` or `uv sync --extra glom`
-- `validate` for Cerberus-backed schema validation: `pip install "hissbytenotation[validate]"` or `uv sync --extra validate`
+- `validate` for Cerberus-backed schema validation: a normal pip install already includes this
 
 The optional Rust speedups are bundled in supported platform wheels for `hissbytenotation`; if your platform does not
 have a wheel yet, install the package normally and fall back to the pure-Python path, or build the extension locally:
@@ -56,6 +56,21 @@ have a wheel yet, install the package normally and fall back to the pure-Python 
 ```bash
 cd rust && maturin develop --release
 ```
+
+### Run from a git clone, without installing
+
+This needs only Python and tkinter: no pip, no virtual environment and no access to PyPI.
+
+```bash
+git clone https://github.com/matthewdeanmartin/hissbytenotation.git
+cd hissbytenotation
+python -m hissbytenotation gui
+```
+
+No git? Use **Code > Download ZIP** on GitHub, unzip it, and run the last command in that folder.
+
+Loading, dumping and most of the GUI work this way. The query (`glom`), formatting (`black`) and schema validation
+(`cerberus`) features tell you which package is missing.
 
 ## Usage
 
