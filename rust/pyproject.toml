@@ -12,7 +12,7 @@ authors = [
 license = {text = "MIT"}
 readme = "README.md"
 requires-python = ">=3.11"
-keywords = ["serializer", "deserializer", "hbn",]
+keywords = ["hbn", "python-literals", "serialization", "deserialization", "data-format"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
@@ -24,6 +24,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.15",
+    "Topic :: Text Processing :: General",
 ]
 dependencies = [
     "cerberus>=1.3.8",
