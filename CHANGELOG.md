@@ -8,6 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Python 3.15 support.
 
+### Changed
+- README explains how to run from a git clone with only the standard library
+
 ## [0.4.0] - 2026-03-25
 ### Changed
 - Improve internal build and CI configuration
